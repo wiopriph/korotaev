@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "nuxt dev",
-    "generate": "nuxt generate",
+    "build": "nuxt generate",
     "preview": "npx serve .output/public",
+    "deploy": "npx wrangler deploy",
     "typecheck": "nuxt typecheck",
     "postinstall": "nuxt prepare"
   },

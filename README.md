@@ -7,7 +7,7 @@ One-page personal site. Nuxt 4 + Nuxt UI 4, fully static, dark only.
 ```bash
 npm install
 npm run dev          # http://localhost:3000
-npm run generate     # static build -> .output/public
+npm run build        # static build -> .output/public
 npm run preview      # serve the static build
 npm run typecheck
 ```
@@ -26,5 +26,5 @@ so the footer year is set at build time. Remove that option before adding anythi
 
 ## Deploy (Cloudflare)
 
-Workers: build command `npm run generate`, deploy command `npx wrangler deploy` (config in `wrangler.jsonc`).
-Pages: build command `npm run generate`, output directory `.output/public`.
+Workers: build command `npm run build`, deploy command `npm run deploy` (config in `wrangler.jsonc`).
+Every push to `master` triggers a build.
