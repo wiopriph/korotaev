@@ -11,6 +11,9 @@ export default defineNuxtConfig({
   // Without this, Cloudflare CI auto-selects the Worker preset and skips prerendering `/`
   nitro: { preset: 'static' },
 
+  // Render app/error.vue into 404.html instead of an empty SPA shell
+  experimental: { prerenderErrorPages: true },
+
   ui: {
     // Dark only: the `dark` class is set statically on <html>
     colorMode: false,

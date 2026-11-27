@@ -17,7 +17,9 @@ Node 24 (see `.nvmrc`).
 ## Edit
 
 - `app/site.config.ts` - name, role, description, projects, contacts.
-- `app/app.vue` - markup and SEO tags.
+- `app/pages/index.vue` - home page markup and SEO tags.
+- `app/error.vue` - the 404 page, prerendered into `404.html`.
+- `app/layouts/default.vue` - container and footer shared by both pages.
 - `app/assets/css/main.css` - design tokens (colors, font, content width).
 - `public/` - favicon, `robots.txt`, `sitemap.xml`.
 
