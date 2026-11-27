@@ -1,24 +1,22 @@
+// Language-independent data only. Translatable text lives in the <i18n> blocks of the pages.
+
 interface Project {
+  id: string
   name: string
-  description: string
   url: string
 }
 
 interface Contact {
-  label: string
+  id: string
   url: string
   icon: string
 }
 
 interface SiteConfig {
   url: string
-  name: string
-  role: string
-  title: string
-  description: string
-  projects: Project[]
   email: string
   telegramUrl: string
+  projects: Project[]
   contacts: Contact[]
 }
 
@@ -27,42 +25,17 @@ const telegramUrl = 'https://t.me/wiopriph'
 
 export const site: SiteConfig = {
   url: 'https://korotaev.es',
-  name: 'Evgenii Korotaev',
-  role: 'Software Engineer & Entrepreneur',
-  title: 'Evgenii Korotaev — Software Engineer & Entrepreneur',
-  description:
-    'I build digital products, automate business operations, and develop technology-driven businesses across international markets.',
-  projects: [
-    {
-      name: 'Ambo Market',
-      description: 'Classifieds platform in Angola',
-      url: 'https://ambo.market',
-    },
-    {
-      name: 'Amoda',
-      description: 'Fashion & e-commerce in Angola',
-      url: 'https://amoda.ao',
-    },
-    {
-      name: 'Boleia',
-      description: 'Intercity ridesharing platform in Angola',
-      url: 'https://boleia.ao',
-    },
-    {
-      name: 'Superman Samui',
-      description: 'Construction & heavy equipment in Thailand',
-      url: 'https://supermansamui.com',
-    },
-    {
-      name: 'TonLog',
-      description: 'Business management software for heavy equipment operators',
-      url: 'https://tonlog.com',
-    },
-  ],
   email,
   telegramUrl,
+  projects: [
+    { id: 'amoda', name: 'Amoda', url: 'https://amoda.ao' },
+    { id: 'supermanSamui', name: 'Superman Samui', url: 'https://supermansamui.com' },
+    { id: 'tonlog', name: 'TonLog', url: 'https://tonlog.com' },
+    { id: 'amboMarket', name: 'Ambo Market', url: 'https://ambo.market' },
+    { id: 'boleia', name: 'Boleia', url: 'https://boleia.ao' },
+  ],
   contacts: [
-    { label: 'Telegram', url: telegramUrl, icon: 'i-lucide-send' },
-    { label: 'Email', url: `mailto:${email}`, icon: 'i-lucide-mail' },
+    { id: 'telegram', url: telegramUrl, icon: 'i-lucide-send' },
+    { id: 'email', url: `mailto:${email}`, icon: 'i-lucide-mail' },
   ],
 }
