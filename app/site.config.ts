@@ -16,6 +16,8 @@ interface SiteConfig {
   url: string
   email: string
   telegramUrl: string
+  nameVariants: string[]
+  profiles: string[]
   projects: Project[]
   contacts: Contact[]
 }
@@ -27,6 +29,15 @@ export const site: SiteConfig = {
   url: 'https://korotaev.es',
   email,
   telegramUrl,
+  // Every spelling the name is searched by; feeds schema.org alternateName
+  nameVariants: ['Evgenii Korotaev', 'Евгений Коротаев', 'Evgeny Korotaev'],
+  // Feeds schema.org sameAs, so search engines link the site and the profiles to one person
+  profiles: [
+    'https://www.linkedin.com/in/ekorotaev',
+    'https://github.com/wiopriph',
+    'https://www.facebook.com/ekorotaev',
+    telegramUrl,
+  ],
   projects: [
     { id: 'amoda', name: 'Amoda', url: 'https://amoda.ao' },
     { id: 'supermanSamui', name: 'Superman Samui', url: 'https://supermansamui.com' },
